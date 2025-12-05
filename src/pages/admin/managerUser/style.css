@@ -1,0 +1,36 @@
+.header_custom{
+    display: flex;
+    justify-content: space-around;
+    gap:200px
+}
+.header_custom button{
+    height: 40px;
+    width: 305px;
+    background-color: #ffffff;
+    border: none;
+    font-size: 18px;
+    
+}
+.input-search{
+    height: 40px;
+    width: 600px;
+    border-radius: 1px;
+}
+.length-user{
+      display: inline-block;
+  padding: 6px 7px;
+  font-size: 10px;
+  font-weight: 500;
+  border-radius: 9999px;
+  text-transform: capitalize;
+  width: fit-content;
+    color: #9333ea;
+  background-color: #f9f5ff;
+}
+
+
+.content_custom{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between !important
+}

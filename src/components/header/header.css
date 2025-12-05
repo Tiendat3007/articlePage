@@ -1,0 +1,157 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+}
+.header {
+  position: fixed;
+  top:0;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+    overflow: visible !important;
+  z-index: 9999999; 
+
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 15.5px;
+}
+
+.logo img {
+  width: 24px;
+  height: 24px;
+}
+.logo h3 {
+  cursor: pointer;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  height: 40px;
+  width: 800px;}
+
+
+
+.search-box i {
+  color: #aaa;
+}
+
+.profile {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  z-index: 2000; /* tăng để nổi lên trên */
+}
+
+.profile .avatar {
+  width: 40px;
+  height: 40px;
+  background-color: #fde3cf; /* màu nền khi không có avatar */
+  color: #f56a00;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+  box-shadow: 0 0 3px rgba(0,0,0,0.2);
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  right: 0px;
+  top: 40px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 200px;
+  padding: 10px 0;
+  z-index: 100;
+}
+
+.profile:hover .dropdown {
+  display: block;
+    width: 200px;
+
+}
+
+.dropdown .user-info {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.img {
+  width: 32px;
+  height: 32px;
+  padding: 15px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.dropdown .user-info p {
+  font-size: 12px;
+  color: gray;
+  margin: 0;
+}
+
+.dropdown ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dropdown li {
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dropdown li:hover {
+  background: #f5f5f5;
+}
+.btn button{
+  height: 40px;
+  width: 88px;
+  background-color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn button:hover{
+  height: 40px;
+  width: 88px;
+  background-color: rgb(218, 177, 177);
+  color: red;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.link{
+  position: relative;
+  text-decoration: none;
+  color: red;
+}

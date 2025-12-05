@@ -1,0 +1,109 @@
+.login_page {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+  background: #fff;
+}
+
+.login_container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex: 1;
+  padding: 40px;
+}
+
+.login_left img {
+  width: 576px;
+  height: 384.5px;
+  margin-bottom: 100px;
+}
+
+.login_right {
+  width: 432px;
+  height: 423px;
+}
+
+.login_right h2 {
+  margin-bottom: 15px;
+}
+
+.login_social {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.login_social button {
+  border: none;
+  background: #1877f2;
+  color: white;
+  width: 35px;
+  height: 35px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.or {
+  text-align: center;
+  color: #666;
+  margin: 15px 0;
+}
+
+.login_form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.login_form label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.login_form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.btn_login {
+  background: #1877f2;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+  width: 130px;
+}
+
+.signup_text {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.register_link {
+  color: red;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login_footer {
+  background: #0066ff;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+  font-size: 14px;
+  height: 72px;
+}
+
+.social_icons i {
+  margin-left: 15px;
+  cursor: pointer;
+}

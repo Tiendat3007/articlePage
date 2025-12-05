@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.signup-page {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: radial-gradient(circle at 30% 20%, #243b6b 0%, #0f1f3a 50%, #0b1630 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.decor {
+  position: absolute;
+  z-index: 1;
+  opacity: 0.9;
+  filter: drop-shadow(0 0 40px rgba(160, 0, 255, 0.3));
+}
+
+.decor-left {
+  width: 220px;
+  top: 30px;
+  left: 450px;
+}
+
+.decor-right {
+  width: 300px;
+  bottom: 40px;
+  right: 0;
+}
+
+.signup-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  color: white;
+}
+
+
+.signup-text p {
+  font-size: 15.88px;
+  opacity: 0.8;
+}
+
+.signup-form {
+  background: #f2f2f2;
+  color: #111;
+  padding: 30px 40px;
+  border-radius: 10px;
+  width: 492px;
+    height: 554px;
+    display:flex ;
+    flex-direction: column;
+    justify-content: center;
+    margin-right: 200px;
+    gap:20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.signup-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #722ed1;
+  box-shadow: 0 0 0 2px rgba(114, 46, 209, 0.2);
+}
+
+.btn-signup {
+  background: #1677ff;
+  color: white;
+  border: none;
+  padding: 8px 0;
+  border-radius: 4px;
+  width: 100%;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 10px;
+  width: 100px;
+}
+
+.btn-signup:hover {
+  background: #0958d9;
+}
+
+.login-text {
+  text-align: start;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.login-text a {
+  text-decoration: none;
+  color: black;
+
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  color: #333;
+}

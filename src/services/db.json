@@ -1,0 +1,198 @@
+{
+  "users": [
+    {
+      "id": "999999",
+      "firstName": "admin",
+      "lastName": "admin123",
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "status": true,
+      "role": "admin"
+    },
+    {
+      "id": "254037",
+      "firstName": "NGUYỄN",
+      "lastName": "ĐẠT(N24DTCN012)",
+      "email": "123@gmail.com",
+      "password": "123456",
+      "status": true,
+      "role": "user"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Ngày đầu tiên ở công ty mới",
+      "entryId": "1",
+      "mood": "Happy",
+      "content": "Hôm nay là ngày đầu tiên tôi đi làm ở công ty mới. Mọi thứ đều rất khác so với trước đây – văn phòng sáng sủa, mọi người thân thiện, và tôi cảm nhận rõ sự hứng khởi trong công việc. Buổi sáng, tôi được giới thiệu với team và được hướng dẫn sử dụng hệ thống nội bộ. Dù có hơi bối rối, nhưng tôi thấy vui vì mình đang bắt đầu một hành trình mới đầy thử thách.",
+      "status": "public",
+      "id": "101",
+      "userId": "254037",
+      "category": "Work & Career",
+      "image": "https://res.cloudinary.com/dpqqpvzjv/image/upload/v1761816803/jasdceut5omynswcnfus.jpg",
+      "date": "2025-10-27T08:30:00.000Z"
+    },
+    {
+      "title": "Một buổi chiều mưa đầy cảm xúc",
+      "entryId": "2",
+      "mood": "Sad",
+      "content": "Chiều nay trời đổ mưa bất chợt, tôi ngồi bên cửa sổ nhìn từng giọt nước rơi xuống. Có một nỗi buồn lặng lẽ len lỏi, không rõ lý do. Có lẽ là do tôi nhớ lại những kỷ niệm cũ – những người bạn, những cuộc trò chuyện, và những điều đã không còn. Mưa khiến mọi thứ trở nên mờ ảo, nhưng cũng giúp tôi thấy rõ hơn những cảm xúc thật trong lòng.",
+      "status": "public",
+      "id": "102",
+      "userId": "254037",
+      "category": "Daily Journal",
+      "image": "https://res.cloudinary.com/dpqqpvzjv/image/upload/v1761816819/mhgkbke3iwcjtu3tcoyd.jpg",
+      "date": "2025-10-28T16:20:00.000Z"
+    },
+    {
+      "title": "Buổi sáng đầy năng lượng",
+      "entryId": "3",
+      "mood": "Motivated",
+      "content": "Tôi thức dậy sớm hơn mọi ngày, pha một tách cà phê và mở danh sách công việc. Hôm nay, tôi đặt ra mục tiêu hoàn thành toàn bộ task trong buổi sáng. Tôi bật nhạc nhẹ và bắt đầu từng bước một. Thật ngạc nhiên khi nhận ra rằng chỉ cần có kế hoạch rõ ràng, mọi thứ trở nên dễ dàng hơn rất nhiều.",
+      "status": "public",
+      "id": "103",
+      "userId": "254037",
+      "category": "Personal Thoughts",
+      "image": "https://res.cloudinary.com/dpqqpvzjv/image/upload/v1761816880/thcnxqnzo8fhkpszqnk9.jpg",
+      "date": "2025-10-29T06:00:00.000Z"
+    },
+    {
+      "title": "Tản bộ quanh hồ buổi tối",
+      "entryId": "4",
+      "mood": "Relaxed",
+      "content": "Sau một ngày làm việc mệt mỏi, tôi quyết định đi bộ quanh hồ gần nhà. Ánh đèn phản chiếu xuống mặt nước, làn gió nhẹ thổi qua khiến tâm hồn tôi thư giãn lạ thường. Tôi cảm thấy không cần phải nghĩ gì nhiều, chỉ đơn giản là hít thở và tận hưởng khoảnh khắc này.",
+      "status": "public",
+      "id": "104",
+      "userId": "254037",
+      "category": "Emotions & Feelings",
+      "image": "https://res.cloudinary.com/dpqqpvzjv/image/upload/v1761816939/r0xivijk5yqeib1rj2zq.jpg",
+      "date": "2025-10-29T19:00:00.000Z"
+    },
+    {
+      "title": "Quản lí dự án nhật ký (Admin)",
+      "entryId": "3",
+      "mood": "Sad",
+      "content": "Hôm nay là ngày đầu tiên tôi đi làm ở công ty mới. Mọi thứ đều rất khác so với trước đây – văn phòng sáng sủa, mọi người thân thiện, và tôi cảm nhận rõ sự hứng khởi trong công việc. Buổi sáng, tôi được giới thiệu với team và được hướng dẫn sử dụng hệ thống nội bộ. Dù có hơi bối rối, nhưng tôi thấy vui vì mình đang bắt đầu một hành trình mới đầy thử thách.",
+      "status": "public",
+      "id": "8971",
+      "userId": "999999",
+      "category": "Personal Thoughts",
+      "image": "https://res.cloudinary.com/dpqqpvzjv/image/upload/v1761914182/yyujyoirgfvrytb7wuyt.jpg",
+      "date": "2025-10-31T12:36:29.563Z"
+    },
+    {
+      "title": "Khi dự án thành công",
+      "entryId": "3",
+      "mood": "Happy",
+      "content": "Sau nhiều tuần làm việc căng thẳng, cuối cùng dự án đã hoàn thành. Cảm giác nhìn thấy kết quả của sự nỗ lực thật tuyệt vời. Cả nhóm đã cùng nhau ăn mừng, chia sẻ niềm vui và rút ra những bài học cho chặng đường sắp tới. Thành công này là bước đệm để tôi tin tưởng hơn vào bản thân mình.",
+      "status": "public",
+      "id": "105",
+      "userId": "254037",
+      "category": "Personal Thoughts",
+      "image": "https://res.cloudinary.com/dpqqpvzjv/image/upload/v1761816972/cj7vapqxzfiglidtpq98.jpg",
+      "date": "2025-10-30T09:00:00.000Z"
+    },
+    {
+      "title": "Một ngày không như mong đợi",
+      "entryId": "6",
+      "mood": "Sad",
+      "content": "Mọi kế hoạch hôm nay dường như không đi theo ý tôi. Máy tính bị lỗi, email gửi sai người, và tôi quên cả ăn trưa. Cảm giác mệt mỏi và chán nản bao trùm. Nhưng có lẽ, đôi khi những ngày như vậy giúp ta học cách kiên nhẫn và bình tĩnh hơn với bản thân.",
+      "status": "public",
+      "id": "106",
+      "userId": "254037",
+      "category": "Daily Journal",
+      "image": "https://images.unsplash.com/photo-1473187983305-f615310e7daa",
+      "date": "2025-10-30T18:15:00.000Z"
+    },
+    {
+      "title": "Buổi tối nghe nhạc jazz",
+      "entryId": "7",
+      "mood": "Relaxed",
+      "content": "Tôi bật nhạc jazz nhẹ trong căn phòng nhỏ, nhắm mắt lại và thả hồn theo giai điệu. Âm thanh của kèn saxophone khiến mọi lo toan tan biến. Cảm giác như thời gian dừng lại, chỉ còn tôi và âm nhạc.",
+      "status": "public",
+      "id": "107",
+      "userId": "254037",
+      "category": "Emotions & Feelings",
+      "image": "https://images.unsplash.com/photo-1497032205916-ac775f0649ae",
+      "date": "2025-10-31T21:45:00.000Z"
+    },
+    {
+      "title": "Buổi học kỹ năng lãnh đạo",
+      "entryId": "8",
+      "mood": "Motivated",
+      "content": "Hôm nay tôi tham gia một buổi workshop về kỹ năng lãnh đạo. Diễn giả thật truyền cảm hứng – ông nói về cách lắng nghe người khác và xây dựng niềm tin trong đội nhóm. Tôi nhận ra rằng để trở thành một người lãnh đạo tốt, quan trọng nhất là sự thấu hiểu, không chỉ là mệnh lệnh.",
+      "status": "public",
+      "id": "108",
+      "userId": "254037",
+      "category": "Work & Career",
+      "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+      "date": "2025-10-31T10:00:00.000Z"
+    },
+    {
+      "title": "Sáng cuối tuần yên bình",
+      "entryId": "9",
+      "mood": "Relaxed",
+      "content": "Tôi dậy muộn hơn một chút, pha tách trà nóng và mở cửa sổ đón nắng sớm. Không có tiếng chuông điện thoại, không có email công việc. Chỉ là sự yên tĩnh và cảm giác biết ơn vì những điều giản dị trong cuộc sống.",
+      "status": "public",
+      "id": "109",
+      "userId": "254037",
+      "category": "Personal Thoughts",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "date": "2025-11-01T07:30:00.000Z"
+    },
+    {
+      "title": "Tôi đã không bỏ cuộc",
+      "entryId": "10",
+      "mood": "Motivated",
+      "content": "Có những lúc tôi muốn dừng lại, khi khó khăn và áp lực bủa vây. Nhưng hôm nay, nhìn lại chặng đường mình đi qua, tôi thấy tự hào vì không bỏ cuộc. Mỗi thất bại đều dạy tôi điều gì đó, và chính chúng giúp tôi trưởng thành hơn.",
+      "status": "public",
+      "id": "110",
+      "userId": "254037",
+      "category": "Personal Thoughts",
+      "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d",
+      "date": "2025-11-02T20:00:00.000Z"
+    },
+    {
+      "id": "7188",
+      "title": "một buổi chiều ấm áp bên gia đình",
+      "entryId": "2",
+      "mood": "Happy",
+      "content": "Hôm nay là ngày đầu tiên tôi đi làm ở công ty mới. Mọi thứ đều rất khác so với trước đây – văn phòng sáng sủa, mọi người thân thiện, và tôi cảm nhận rõ sự hứng khởi trong công việc. Buổi sáng, tôi được giới thiệu với team và được hướng dẫn sử dụng hệ thống nội bộ. Dù có hơi bối rối, nhưng tôi thấy vui vì mình đang bắt đầu một hành trình mới đầy thử thách.",
+      "status": "public",
+      "userId": "254037",
+      "category": "Daily Journal",
+      "image": "https://res.cloudinary.com/dpqqpvzjv/image/upload/v1761914397/v1gf121vzxfk6kruygzm.jpg",
+      "date": "2025-10-31T12:40:04.069Z"
+    },
+    {
+      "id": "7865",
+      "title": "một ngày may mắn của tôi",
+      "entryId": "4",
+      "mood": "Happy",
+      "content": "Hôm nay là ngày đầu tiên tôi đi làm ở công ty mới. Mọi thứ đều rất khác so với trước đây – văn phòng sáng sủa, mọi người thân thiện, và tôi cảm nhận rõ sự hứng khởi trong công việc. Buổi sáng, tôi được giới thiệu với team và được hướng dẫn sử dụng hệ thống nội bộ. Dù có hơi bối rối, nhưng tôi thấy vui vì mình đang bắt đầu một hành trình mới đầy thử thách.",
+      "status": "public",
+      "userId": "254037",
+      "category": "Emotions & Feelings",
+      "image": "https://res.cloudinary.com/dpqqpvzjv/image/upload/v1761914458/tlflip92bto9trekdi8v.jpg",
+      "date": "2025-10-31T12:41:03.667Z"
+    }
+  ],
+  "entries": [
+    {
+      "id": "1",
+      "name": "Work & Career"
+    },
+    {
+      "id": "2",
+      "name": "Daily Journal"
+    },
+    {
+      "id": "3",
+      "name": "Personal Thoughts"
+    },
+    {
+      "id": "4",
+      "name": "Emotions & Feelings"
+    }
+  ]
+}

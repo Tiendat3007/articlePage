@@ -1,0 +1,49 @@
+.content_custom{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.content_custom h2{
+    text-align: center;
+}
+.page_title {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+
+.add_btn {
+  width: 100%;
+  background-color: #22c55e !important;
+  border-color: #22c55e !important;
+  border-radius: 6px;
+  color: white !important;
+  font-weight: 500;
+}
+
+.table_section {
+ 
+  background-color: #fafafb !important;
+}
+
+.table_title {
+  font-weight: 600;
+}
+
+.ant-table-wrapper,
+.ant-table,
+.ant-table-container,
+.ant-table-content {
+  background-color: #fafafb !important;
+}
+
+.ant-pagination {
+  background-color: #fafafb !important;
+  padding: 10px 0;
+}
+
+.ant-layout {
+  background-color: #fafafb !important;
+  border: none !important;
+  box-shadow: none !important;
+}

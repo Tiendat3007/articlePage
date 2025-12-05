@@ -1,0 +1,268 @@
+.home_all {
+  font-family: "Inter", sans-serif;
+  color: #111827;
+  background: #fff;
+}
+
+
+
+.recent_posts {
+  padding: 20px 170px;
+}
+.recent_posts h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+.recent_grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 20px;
+}
+
+.recent_main {
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+  height: 472px; 
+}
+
+.recent_main img {
+  width: 100%;
+  height: 268px;
+  border-radius: 1px;
+  object-fit: cover;
+}
+
+.recent_main .text-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.recent_main h3 {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+.recent_main p {
+  color: #4b5563;
+  margin-bottom: 30px;
+}
+
+.text-card p{
+    margin-top: 12px;
+  margin-top: 25px;
+}
+
+.side_item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 48px;
+  background: #fff;
+  padding: 10px;
+}
+
+.side_text {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  flex: 1;
+}
+.side_text h4 {
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.side_item img {
+  width: 320px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 1px;
+}
+
+
+#date {
+  font-size: 14px;
+  color: #6941C6;
+  margin-bottom: 10px;
+
+
+}
+
+
+.tag {
+  color: #2563eb;
+  font-weight: 500;
+  font-size: 13px;
+  margin-top: auto !important
+}
+
+ .date {
+  font-size: 13px;
+  color: #6941C6;
+  margin-bottom: 20px;
+}
+
+/* All posts */
+.all_posts {
+  padding: 40px 170px;
+}
+.all_header {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+.all_header a {
+  text-decoration: none;
+  color: #374151;
+  font-weight: 600;
+}
+.all_header a.active {
+  text-decoration: underline;
+}
+.category_filter {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  margin-bottom: 24px;
+  color: #374151;
+}
+.category_filter span {
+  cursor: pointer;
+}
+
+.post_grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap:25px;
+
+  }
+.post_grid h3{
+  color: black;
+}
+
+.post_card {
+  background: #fff;
+  width: 384px;
+  height: 476px;
+  transition: all 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 12px;
+}
+
+.post_card .text-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.active{
+  text-decoration: underline;
+  color: #6d28d9;
+}
+
+.post_card img {
+  width: 100%;
+  border-radius: 1px;
+  height: 240px;
+  object-fit: cover;
+  }
+
+.post_card h3 {
+  margin: 8px 0 4px;
+  font-size: 17px;
+  line-height: 1.3;
+}
+
+.post_card p {
+  color: #4b5563;
+  font-size: 14px;
+}
+
+ .tag {
+  color: #2563eb;
+  font-weight: 500;
+  font-size: 13px;
+  margin-top: auto;
+}
+.post_card:hover { transform: translateY(-8px); }
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+      border-top: 0.1px solid #eeeef0;
+      padding-top: 35px;
+
+}
+.pagination button{
+   border: none;
+    background-Color: white;
+    font-Size: 14px,
+}
+.pages {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  align-items: center;
+}
+
+.pages span {
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #f3f4f6;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.pages span.active_page {
+  background: #4f46e5;
+  color: #fff;
+}
+
+.pages .dots {
+  background: none;
+  cursor: default;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 9999px;
+  text-transform: capitalize;
+  width: fit-content;
+   color: #2563eb;
+  background-color: #f9f5ff;
+}
+
+.tag.daily-journal {
+  color: #2563eb;
+  background-color: #f9f5ff;
+}
+
+.tag.work-career {
+  color: #9333ea;
+  background-color: #ecfdf3;
+}
+
+  .tag.personal-thoughts {
+    color: #f97316;
+    background-color: rgba(249, 115, 22, 0.1);
+  }
+
+.tag.emotions-feelings {
+  color: #7c3aed;
+  background-color: #f4ebff;
+}
+
+.tag:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+  transition: all 0.2s ease;
+}
